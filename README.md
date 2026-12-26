@@ -1,5 +1,5 @@
 <h1 align="center">PZL-130 TC-I Orlik for DCS World</h1>
-<p align="center"><strong>Polish turboprop trainer · Free community module by Bartek16194</strong></p>
+<p align="center"><strong>Version 1.0 · Polish turboprop trainer · Free community module by Bartek16194</strong></p>
 
 ![Orlik 044 under the lights in the hangar](Preview/GitHub/Hangar.png)
 
@@ -11,6 +11,16 @@
 </p>
 
 ## Features
+
+### Wheel brakes
+
+Assign one **Wheel brakes** axis in both taxi modes. In **Simplified** mode (default), the rudder steers the nosewheel and the brake acts equally on both main wheels. In **Realistic** mode, hold the brake and use the rudder to vary pressure between the wheels. **W** also operates the common brake.
+
+Choose **Options → Special → PZL-130 TC-I Orlik → Taxi Steering** before starting a mission. [Compare both modes](PZL-130TC1/Doc/Orlik-TC-I-Manual-EN.pdf#page=8) or practice turning in Training 03 and 06. The instructor adapts the taxi prompts to your selection.
+
+### Exterior and liveries
+
+Choose **Orlik**, **Christmas Reindeer** or **Orlik Tribute** on the Mission Editor payload tab. Enter three digits in **ONBOARD**, including any leading zero. If an older mission shows a missing livery, select the paint scheme again and save the mission.
 
 ### OrlikFM flight model
 
@@ -37,7 +47,7 @@
 
 - **Animated pilot** in cockpit and external views. Hands and feet follow the controls, and the pilot looks into turns.
 - Animated helmet visor, adjustable mirror and an in-cockpit kneeboard with **11 pages**.
-- **119 clickable controls** in the front cockpit, analogue instruments, a fuel computer, warning lights and lamp tests.
+- **121 clickable controls** in the front cockpit, analogue instruments, a fuel computer, warning lights and lamp tests.
 - Polish and English cockpit labels, kneeboard pages and flight manuals.
 
 <p align="center">
@@ -54,16 +64,17 @@
 
 ### Failures and damage
 
-- **28 configurable failures** in the DCS Mission Editor, with adjustable timing and probability.
+- **29 configurable failures** in the DCS Mission Editor, with adjustable timing and probability.
 - **36 damage zones** with effects on lift, drag, control response and aircraft systems.
-- Manual landing gear uplock releases and nitrogen-powered emergency gear extension.
+- Manual landing gear uplock releases and nitrogen-powered emergency gear extension. On panel 44, read the gauge, lift the black handle (RShift + G), turn the yellow valve fully open (RAlt + G), then press the black button on the red placard (RCtrl + G).
 
 ### Visuals, sound and missions
 
 - Reworked 3D model and animations, PBR materials, instrument lighting and rain on the canopy.
 - Dynamic aircraft numbers and an **SCSG-5PZL smoke generator** with 10 minutes of smoke.
+  Press **LCtrl+I** to display the remaining smoke oil and emission time for 3 seconds, e.g. **Smoke oil remaining 34% (3:24)**. Bind **SCSG-5PZL smoke generator – remaining oil / time** in the **Smoke** category for joystick access.
 - Separate engine and propeller sounds for cockpit and external views.
-- **9 Instant Action missions** and **6 interactive training missions** on the Caucasus map.
+- **9 Instant Action missions** and **7 interactive training missions** on the Caucasus map. In **Training 07 – Emergency Gear Extension**, a main hydraulic leak and a stuck nose uplock let you practice nitrogen extension and the right release handle. See manual pages 47–49 and 68 or kneeboard card 09.
 
 ## Limitations
 
@@ -72,6 +83,8 @@ The EFM simplifies aerodynamic forces and moments. Icing affects instrument read
 The module supports one pilot in the **front cockpit**. A functional rear cockpit and multicrew support are not planned.
 
 ## Pilot resources
+
+The version 1.0 manuals cover cockpit language (p. 7), taxi steering (p. 8) and emergency gear extension (pp. 47–49). Each kneeboard has 11 checklist cards.
 
 | Language | Flight manual | Kneeboard checklists |
 | --- | --- | --- |
@@ -87,13 +100,13 @@ The module supports one pilot in the **front cockpit**. A functional rear cockpi
 <details>
 <summary><strong>Install or update the Orlik</strong> · DCS World for Windows</summary>
 
-Download the aircraft package from the [latest release](https://github.com/Bartek16194/DCS_PZL130TC1_Orlik/releases). Close DCS and move any previous Orlik installation out of `Mods\aircraft`. Extract the `PZL130TC1` folder into your active DCS profile so the module loads from this path.
+Download the aircraft package from the [latest release](https://github.com/Bartek16194/DCS_PZL130TC1_Orlik/releases). Use **TC130-1.0.zip**. The GitHub source archives contain only documentation and preview images. Close DCS and move any previous Orlik installation out of `Mods\aircraft`. Extract the ZIP into your active DCS profile folder (`Saved Games/DCS` or `Saved Games/DCS.openbeta`). The archive already contains `Mods/aircraft/PZL130TC1/`, so the module loads from this path.
 
 ```text
 %USERPROFILE%\Saved Games\DCS\Mods\aircraft\PZL130TC1\entry.lua
 ```
 
-If your profile uses `DCS.openbeta`, substitute that folder for `DCS`. Choose your cockpit and kneeboard language in the Orlik special options.
+If your profile uses `DCS.openbeta`, substitute that folder for `DCS`. In [Orlik Special options](PZL-130TC1/Doc/Orlik-TC-I-Manual-EN.pdf#page=7), set **Cockpit & Kneeboard** to **Polski** (default) or **English**.
 
 </details>
 
